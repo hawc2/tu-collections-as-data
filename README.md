@@ -31,4 +31,4 @@ hugo server -D
 
 ## Deployment
 
-Automatically deployed to GitHub Pages via GitHub Actions on push to `main`.
+The site is not currently published. GitHub Pages is switched off for this repository; the workflow in `.github/workflows/gh-pages.yml` built and deployed it on each push to `main`.
