@@ -32,3 +32,7 @@ hugo server -D
 ## Deployment
 
 The site is not currently published. GitHub Pages is switched off for this repository; the workflow in `.github/workflows/gh-pages.yml` built and deployed it on each push to `main`.
+
+## License
+
+The code in this repository is under the MIT License (see `LICENSE`). The site's own text is under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0). The images and the item titles and descriptions come from Temple University Libraries' digital collections and are not covered by either license.
